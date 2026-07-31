@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Python Developer & Automation Specialist</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card-bg: #1e293b;
+      --accent: #38bdf8;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --border: #334155;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 3rem;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+    }
+
+    .tagline {
+      font-size: 1.25rem;
+      color: var(--accent);
+      font-weight: 500;
+      margin-bottom: 1rem;
+    }
+
+    .bio {
+      color: var(--text-muted);
+      max-width: 700px;
+    }
+
+    .section-title {
+      font-size: 1.5rem;
+      margin: 2.5rem 0 1.25rem 0;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.5rem;
+    }
+
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .skill-badge {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      padding: 0.4rem 0.8rem;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      color: var(--accent);
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .project-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.5rem;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+    }
+
+    .project-title {
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+      color: var(--text);
+    }
+
+    .project-desc {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+    }
+
+    .project-tags {
+      display: flex;
+      gap: 0.4rem;
+      flex-wrap: wrap;
+      margin-bottom: 1rem;
+    }
+
+    .tag {
+      font-size: 0.75rem;
+      background: rgba(56, 189, 248, 0.1);
+      color: var(--accent);
+      padding: 0.2rem 0.5rem;
+      border-radius: 4px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #0f172a;
+      padding: 0.6rem 1.2rem;
+      border-radius: 6px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: opacity 0.2s ease;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+    }
+
+    .contact-box {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    footer {
+      margin-top: 4rem;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Python Developer & Automation Specialist</h1>
+      <p class="tagline">Building clean, efficient Python scripts, scrapers, and automated workflows.</p>
+      <p class="bio">
+        I help businesses and individuals streamline repetitive tasks, extract data, and construct robust tools using
+        Python and modern web technology.
+      </p>
+    </header>
+
+    <h2 class="section-title">Core Technologies</h2>
+    <div class="skills-grid">
+      <span class="skill-badge">Python 3</span>
+      <span class="skill-badge">OOP & Modular Architecture</span>
+      <span class="skill-badge">Task Automation</span>
+      <span class="skill-badge">Web Scraping</span>
+      <span class="skill-badge">Data Handling & Parsing</span>
+      <span class="skill-badge">API Integration</span>
+      <span class="skill-badge">HTML/CSS & Webflow</span>
+      <span class="skill-badge">Git & GitHub</span>
+    </div>
+
+    <h2 class="section-title">Featured Projects & Services</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3 class="project-title">Automated Data Extractor</h3>
+        <p class="project-desc">Custom Python script that extracts, cleans, and organizes structured data from web
+          sources into CSV/JSON format automatically.</p>
+        <div class="project-tags">
+          <span class="tag">Python</span>
+          <span class="tag">BeautifulSoup</span>
+          <span class="tag">Automation</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h3 class="project-title">Object-Oriented Task Engine</h3>
+        <p class="project-desc">Modular Python application leveraging classes and inheritance to process batch
+          operations and manage local file systems.</p>
+        <div class="project-tags">
+          <span class="tag">Python</span>
+          <span class="tag">OOP</span>
+          <span class="tag">CLI Tool</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h3 class="project-title">Custom Scripting Services</h3>
+        <p class="project-desc">Tailored automation tools built for clients to reduce manual workload and convert raw
+          inputs into structured reports.</p>
+        <div class="project-tags">
+          <span class="tag">Scripting</span>
+          <span class="tag">APIs</span>
+          <span class="tag">Workflow Automation</span>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="section-title">Get In Touch</h2>
+    <div class="contact-box">
+      <p style="margin-bottom: 1rem; color: var(--text-muted);">Have a project or script you need built? Let's connect.
+      </p>
+      <a href="mailto:your-email@example.com" class="btn">Send Email</a>
+    </div>
+
+    <footer>
+      <p>© 2026 • Built with HTML, CSS & Python Logic</p>
+    </footer>
+  </div>
+
+</body>
+
+</html>
